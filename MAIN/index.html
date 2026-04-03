@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ROMINIMALCULTURE</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+    
+
+        <div class="logo-wrapper">
+            <img src="../IMAGES/SPINNING1.gif" alt="gif" class="logo-gif">
+            <img src="../IMAGES/ROMINIMALLOGO.webp" alt="ROMINIMAL" class="site-logo">
+            <img src="../IMAGES/SPINNING2.gif" alt="gif" class="logo-gif">
+        </div>
+
+    <nav>
+
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="news.html" class="nav-link">NEWS</a>
+        <a href="music.html" class="nav-link">MUSIC</a>
+        <a href="podcast.html" class="nav-link">PODCAST SERIES</a>
+        <a href="events.html" class="nav-link">EVENTS</a>
+        <a href="shop.html" class="nav-link">SHOP</a>
+        <a href="contact.html" class="nav-link">CONTACT US</a>
+
+    </nav>
+
+
+    <section>   
+        <div class="grid">
+
+        <div class="card featured">
+            <img src="../IMAGES/POZAHOME1.jpg" alt="test1">
+            <div class="title">PRIKU</div>
+        </div>
+
+        <div class="card">
+            <img src="../IMAGES/POZAHOME2.png" alt="test2">
+            <div class="title">AFTER CAPOSILE</div>
+        </div>
+
+        <div class="card">
+            <img src="../IMAGES/POZAHOME3.jpg" alt="test3">
+            <div class="title">BLACK COFFEE</div>
+        </div>
+
+        <div class="card">
+            <img src="../IMAGES/POZAHOME4.jpg" alt="test4">
+            <div class="title">FRANCO CINELLI</div>
+        </div>
+
+        <div class="card">
+            <img src="../IMAGES/POZAHOME5.jpg" alt="test5">
+            <div class="title">MIHAI POL</div>
+        </div>
+  
+
+    </section>
+    
+    <h2>LATEST NEWS</h2>
+
+    <div class="news-grid">
+
+        <a href="news/article1.html" class="news-featured">
+            <img src="../IMAGES/NEWS1.jpg" alt="Featured News">
+            <h3>UNUM Festival 2026: Europe’s Hidden Gem Unveils Full Lineup and a New Secret Stage</h3>
+        </a>
+
+        <div class="news-list">
+
+            <a href="news/article2.html" class="news-item">
+                <img src="../IMAGES/NEWS2.webp" alt="News 2">
+                <p>Multiple hard techno DJs removed from events amid allegations of sexual misconduct</p>
+            </a>
+
+            <a href="news/article3.html" class="news-item">
+                <img src="../IMAGES/NEWS3.webp" alt="News 3">
+                <p>City of Montreal announces new programme for extended-hour venues</p>
+            </a>
+
+            <a href="news/article4.html" class="news-item">
+                <img src="../IMAGES/NEWS4.jpeg" alt="News 4">
+                <p>'Dancefloor is not safe': Sexual assault claims in techno scene exposed by whistleblower</p>
+            </a>
+
+            <a href="news/article5.html" class="news-item">
+                <img src="../IMAGES/NEWS5.webp" alt="News 5">
+                <p>Fred again.. shares full tracklist and stories from Thomas Bangalter Alexandra Palace b2b</p>
+            </a>
+        </div>
+    </div>
+
+
+
+
+    <h2>PODCAST SERIES</h2>
+
+        <section class="podcast-page">
+            <div class="podcast-row">
+
+                <div class="podcast-card">
+                <h3 class="podcast-card-title">Arapu - Exclusive MEOKO Podcast 241</h3>
+                <p class="podcast-card-desc">The Romanian maestro delivers a 78-minute journey through deep minimal and micro-house.</p>
+
+                <div class="audio-wrapper">
+                    <div class="player-controls">
+                    <button class="play-btn" onclick="togglePodcast('arapu-audio', this)">
+                        <span class="play-icon">▶</span>
+                    </button>
+                    <div class="player-right">
+                        <div class="progress-wrapper">
+                        <span class="time-current">0:00</span>
+                        <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1" oninput="seekPodcast('arapu-audio', this)">
+                        <span class="time-total">0:00</span>
+                        </div>
+                        <div class="volume-wrapper">
+                        <span>🔈</span>
+                        <input type="range" class="volume-bar" value="100" min="0" max="100" oninput="setVolume('arapu-audio', this)">
+                        <span>🔊</span>
+                        </div>
+                    </div>
+                    </div>
+                    <audio id="arapu-audio" src="../AUDIO/arapu.mp3"></audio>
+                </div>
+
+                <div class="podcast-card-footer">
+                    <span>Oct 11, 2017</span>
+                </div>
+                </div>
+
+                <div class="podcast-card">
+                <h3 class="podcast-card-title">Priku [GH003 - Podcast Series]</h3>
+                <p class="podcast-card-desc">The heart of Romania's underground electronic music by Priku.</p>
+
+                <div class="audio-wrapper">
+                    <div class="player-controls">
+                    <button class="play-btn" onclick="togglePodcast('priku-audio', this)">
+                        <span class="play-icon">▶</span>
+                    </button>
+                    <div class="player-right">
+                        <div class="progress-wrapper">
+                        <span class="time-current">0:00</span>
+                        <input type="range" class="progress-bar" value="0" min="0" max="100" step="0.1" oninput="seekPodcast('priku-audio', this)">
+                        <span class="time-total">0:00</span>
+                        </div>
+                        <div class="volume-wrapper">
+                        <span>🔈</span>
+                        <input type="range" class="volume-bar" value="100" min="0" max="100" oninput="setVolume('priku-audio', this)">
+                        <span>🔊</span>
+                        </div>
+                    </div>
+                    </div>
+                    <audio id="priku-audio" src="../AUDIO/priku.mp3"></audio>
+                </div>
+
+                    <div class="podcast-card-footer">
+                        <span>Mar 22, 2019</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+    <section class="premieres">
+        <h2>PREMIERES</h2>
+
+            <div class="premieres-grid">
+
+                <a href="https://soundcloud.com/trommelmusic/premiere-3-almat-your-body" class="premiere-item">
+                    <img src="../IMAGES/PREMIERE1.png" alt="ALMAT">
+                    <p>Premiere: 3 - ALMAT - Your Body [S47EP002]</p>
+                </a>
+
+                <a href="https://soundcloud.com/trommelmusic/premiere-b2-mr-11-15-tripatura" class="premiere-item">
+                    <img src="../IMAGES/PREMIERE2.png" alt="Acaenesis">
+                    <p>Premiere: B2 - Acaenesis - Treasure Seeker (VIY's Gold Mix) [SKARB002]</p>
+                </a>
+
+                <a href="https://soundcloud.com/trommelmusic/premiere-a2-audio-labour-take" class="premiere-item">
+                    <img src="../IMAGES/PREMIERE3.png" alt="Louie Fresco">
+                    <p>Premiere: B2 - Louie Fresco & Raugroove - Une Autre Vision Du Monde [MIKR0002]</p>
+                </a>
+
+                <a href="https://soundcloud.com/trommelmusic/premiere-a1-heartbreak-hombres" class="premiere-item">
+                    <img src="../IMAGES/PREMIERE4.png" alt="Mr. 11 15">
+                    <p>Premiere: B2 - Mr. 11 15 - Tripatura [SK003]</p>
+                </a>
+
+                <a href="https://soundcloud.com/trommelmusic/premiere-b2-acaenesis-treasure" class="premiere-item">
+                    <img src="../IMAGES/PREMIERE5.png" alt="DJ Popup">
+                    <p>Premiere: B2 - DJ Popup - RK [A404009]</p>
+                </a>
+
+                <a href="https://soundcloud.com/trommelmusic/premiere-b2-dj-popup-rk" class="premiere-item">
+                    <img src="../IMAGES/PREMIERE6.png" alt="DJ Cptik">
+                    <p>Premiere: A1 - DJ Cptik - Depart Imminent [TTR006]</p>
+                </a>
+
+            </div>
+    </section>
+
+    <section class="youtube-section">
+        <h2>LATEST FROM OUR YOUTUBE CHANNEL</h2>
+
+        <div class="youtube-wrapper">
+
+            <iframe id="youtube-player" class="youtube-main"
+            src="https://www.youtube.com/embed/JvtykH5yhoo"
+            frameborder="0" allowfullscreen>
+            </iframe>
+
+            <div class="youtube-list">
+
+            <div class="youtube-item active" onclick="loadVideo('iFc4zdknzAU', this)">
+                <img src="https://img.youtube.com/vi/JvtykH5yhoo/mqdefault.jpg" alt="Video 1">
+                <div class="youtube-item-info">
+                <p>Chevi - Emancipation</p>
+                <span>08:34</span>
+                </div>
+            </div>
+
+            <div class="youtube-item" onclick="loadVideo('iFc4zdknzAU', this)">
+                <img src="https://img.youtube.com/vi/iFc4zdknzAU/mqdefault.jpg" alt="Video 2">
+                <div class="youtube-item-info">
+                <p>Quantifiq - Organica (Sakdat Remix)</p>
+                <span>08:11</span>
+                </div>
+            </div>
+
+            <div class="youtube-item" onclick="loadVideo('IL--YEuJAQs', this)">
+                <img src="https://img.youtube.com/vi/IL--YEuJAQs/mqdefault.jpg" alt="Video 3">
+                <div class="youtube-item-info">
+                <p>Techu - Wellington</p>
+                <span>07:14</span>
+                </div>
+            </div>
+
+            <div class="youtube-item" onclick="loadVideo('8KVTszlq64c', this)">
+                <img src="https://img.youtube.com/vi/8KVTszlq64c/mqdefault.jpg" alt="Video 3">
+                <div class="youtube-item-info">
+                <p>Dubphone - Reconnect with yourself</p>
+                <span>07:44</span>
+                </div>
+            </div>
+
+            <!-- KEEP ADDING -->
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="must-read">
+        <h2>MUST READ</h2>
+
+            <div class="must-read-grid">
+
+                <a href="articles/alcachofa.html" class="article-card">
+                    <img src="../IMAGES/MR1.png" alt="Alcachofa">
+                    <h3>Celebrating fifteen years of Alcachofa's twisted brilliance</h3>
+                </a>
+
+                <a href="articles/fabric.html" class="article-card">
+                    <img src="../IMAGES/MR2.webp" alt="Fabric">
+                    <h3>Fabric celebrated 20 years of parties in expected illustrious style</h3>
+                </a>
+
+                <a href="articles/molly.html" class="article-card">
+                    <img src="../IMAGES/MR3.webp" alt="Molly">
+                    <h3>Molly: from Rex Club to the world</h3>
+                </a>
+
+                <a href="articles/alci.html" class="article-card">
+                    <img src="../IMAGES/MR4.webp" alt="ALCI">
+                    <h3>Rising Stars: ALCI</h3>
+                </a>
+
+                <a href="articles/georgia.html" class="article-card">
+                    <img src="../IMAGES/MR5.webp" alt="Georgia">
+                    <h3>Audio Space: Georgian Connection</h3>
+                </a>
+
+                <a href="articles/rare.html" class="article-card">
+                    <img src="../IMAGES/MR6.webp" alt="RA+RE">
+                    <h3>In conversation with RA+RE on the female experience within the underground scene</h3>
+                </a>
+
+                <!-- KEEP ADDING -->
+
+            </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+
+
+            <div class="footer-about">
+                <h4>ABOUT US</h4>
+                <p>Rominimal is a media platform and online electronic music magazine focusing on events, music and producers from the underground scene.</p>
+                <p>Contact us: <a href="mailto:contact@rominimal.com">contact@rominimal.com</a></p>
+            </div>
+
+            <div class="footer-logo">
+                <img src="../IMAGES/ROMINIMALLOGO.webp" alt="ROMINIMAL">
+            </div>
+
+            <div class="footer-follow">
+                <h4>FOLLOW US</h4>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/rominimal.culture" target="_blank">📷</a>
+                    <a href="https://www.youtube.com/@rominimalculture1499" target="_blank">▶️</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+    </div>
+
+
+    <script>
+        /* PODCAST PLAYER */
+        const podcastStates = {};
+
+        function togglePodcast(audioId, btn) {
+            const audio = document.getElementById(audioId);
+            const icon = btn.querySelector('.play-icon');
+
+            document.querySelectorAll('audio').forEach(a => {
+            if (a.id !== audioId) {
+                a.pause();
+                const otherBtn = document.querySelector(`[onclick="togglePodcast('${a.id}', this)"]`);
+                if (otherBtn) otherBtn.querySelector('.play-icon').textContent = '▶';
+                podcastStates[a.id] = false;
+            }
+            });
+
+            if (!podcastStates[audioId]) {
+            audio.play();
+            podcastStates[audioId] = true;
+            icon.textContent = '⏸';
+            btn.classList.add('playing');
+            } else {
+            audio.pause();
+            podcastStates[audioId] = false;
+            icon.textContent = '▶';
+            btn.classList.remove('playing');
+            }
+
+            audio.addEventListener('timeupdate', () => {
+            const card = btn.closest('.audio-wrapper');
+            const progressBar = card.querySelector('.progress-bar');
+            const timeCurrent = card.querySelector('.time-current');
+            const timeTotal = card.querySelector('.time-total');
+            const progress = (audio.currentTime / audio.duration) * 100 || 0;
+            progressBar.value = progress;
+            progressBar.style.background = `linear-gradient(to right, #e05a2b ${progress}%, #555 ${progress}%)`;
+            timeCurrent.textContent = formatTime(audio.currentTime);
+            timeTotal.textContent = formatTime(audio.duration);
+            });
+        }
+
+        function seekPodcast(audioId, bar) {
+            const audio = document.getElementById(audioId);
+            audio.currentTime = (bar.value / 100) * audio.duration;
+            bar.style.background = `linear-gradient(to right, #e05a2b ${bar.value}%, #555 ${bar.value}%)`;
+        }
+
+        function setVolume(audioId, bar) {
+            const audio = document.getElementById(audioId);
+            audio.volume = bar.value / 100;
+            bar.style.background = `linear-gradient(to right, #e05a2b ${bar.value}%, #555 ${bar.value}%)`;
+        }
+
+        function formatTime(seconds) {
+            if (isNaN(seconds)) return '0:00';
+            const m = Math.floor(seconds / 60);
+            const s = Math.floor(seconds % 60).toString().padStart(2, '0');
+            return `${m}:${s}`;
+        }
+
+
+
+
+        /* YOUTUBE PLAYER */
+
+        function loadVideo(videoId, el) {
+
+        document.getElementById('youtube-player').src =
+        `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+
+        document.querySelectorAll('.youtube-item').forEach(i => i.classList.remove('active'));
+        el.classList.add('active');
+        }
+    </script>
+
+
+
+</body>
+
+</html>
